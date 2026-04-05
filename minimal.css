@@ -1,0 +1,118 @@
+/* @theme minimal-dark */
+
+@import 'default';
+
+:root {
+  --bg: #121417;       /* 핵심: 완전 블랙 X, 소프트 다크 */
+  --text: #e8e8e8;     /* 눈 편한 밝은 회색 */
+  --muted: #8b8b8b;
+  --accent: #4da3ff;   /* 포인트 컬러 */
+  --code-bg: #1b1f26;
+  --border: #2a2f3a;
+}
+
+/* 전체 슬라이드 */
+section {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Noto Sans KR", sans-serif;
+  padding: 72px 88px;
+  font-size: 32px;
+  line-height: 1.5;
+}
+
+/* 제목 */
+h1 {
+  font-size: 2.3em;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+h1, h2, h3 {
+  color: #ffffff;
+}
+
+/* 표지 */
+section.lead {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.lead h1 {
+  font-size: 2.8em;
+  margin-bottom: 0.1em;
+}
+
+section.lead p {
+  color: var(--muted);
+  font-size: 1.05em;
+}
+
+/* 본문 */
+p, li {
+  color: var(--text);
+}
+
+/* 강조 */
+strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* 리스트 */
+ul {
+  padding-left: 1.2em;
+}
+
+li + li {
+  margin-top: 0.35em;
+}
+
+/* inline code */
+code {
+  background: var(--code-bg);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+/* code block */
+pre {
+  background: var(--code-bg);
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid var(--border);
+}
+
+/* 이미지 */
+img {
+  max-width: 100%;
+  display: block;
+  margin: 24px auto;
+}
+
+/* 페이지 번호 */
+section::after {
+  content: attr(data-marpit-pagination);
+  position: absolute;
+  bottom: 28px;
+  right: 40px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 구분선 */
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 32px 0;
+}
